@@ -12,5 +12,4 @@ num2 = int(second)
 result = num1 + num2
 
 #Print the result
-print("Sum", result)
-
+print(f"{num1} + {num2} = {result}")
